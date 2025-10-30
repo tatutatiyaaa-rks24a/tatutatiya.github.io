@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Produk</title>
+
+  <!-- Internal CSS sederhana -->
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+    }
+
+    h1 {
+      color: red; /* warna judul */
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    th, td {
+      border: 1px solid black;
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+
+    footer {
+      text-align: center;
+      color: gray;
+      margin-top: 20px;
+    }
+
+    a {
+      text-decoration: none;
+      color: blue;
+    }
+
+    img {
+      width: 50px;
+      height: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <!-- Bagian ini menampilkan judul dan menu -->
+  <header>
+    <img src="shope.jpeg" 
+     alt="Logo Shopee" width="50">
+    <h1>Data Produk</h1>
+    <a href="#">Home</a> |
+    <a href="#">Tambah Produk</a> |
+    <a href="#">Laporan</a>
+  </header>
+
+  <h2>Daftar Produk</h2>
+  <a href="#">+ Tambah Produk</a>
+  <br><br>
+    <label for="cari">Cari produk atau deskripsi:</label>
+    <input type="text" id="cari" placeholder="Masukkan kata kunci...">
+    <button type="button">Cari</button>
+  <!-- Konten Utama -->
+  <!-- Bagian ini menampilkan tabel data produk -->
+  <table>
+    <tr>
+      <th>No</th>
+      <th>Produk</th>
+      <th>Deskripsi</th>
+      <th>Harga Beli</th>
+      <th>Harga Jual</th>
+      <th>Gambar</th>
+      <th>Aksi</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>Produk A</td>
+      <td>Deskripsi singkat produk A</td>
+      <td>Rp 10.000</td>
+      <td>Rp 15.000</td>
+      <td><img src="shope.jpeg" alt="Logo Shopee"></td>
+      <td><a href="#">Edit</a> | <a href="#">Hapus</a></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>Produk B</td>
+      <td>Deskripsi singkat produk B</td>
+      <td>Rp 20.000</td>
+      <td>Rp 30.000</td>
+      <td><img src="shope.jpeg" alt="Logo Shopee"></td>
+      <td><a href="#">Edit</a> | <a href="#">Hapus</a></td>
+    </tr>
+  </table>
+  <!-- Navigasi Halaman di Bawah Tabel -->
+<div class="pagination" style="margin-top:10px;">
+  <a href="#">1</a>
+  <a href="#">2</a>
+  <a href="#">3</a>
+  <a href="#">Next »</a>
+</div>
+
+<!-- Footer -->
+<footer style="margin-top:15px; text-align:center; color:gray; font-size:14px;">
+</footer>
+
+  <!-- Footer -->
+  <!-- Bagian ini menampilkan catatan bawah -->
+  <footer>
+    <p>© 2025 Data Produk | Dibuat dengan hati</p>
+  </footer>
+
+</body>
+</html>
